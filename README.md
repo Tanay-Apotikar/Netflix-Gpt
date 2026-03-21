@@ -1,8 +1,10 @@
 # Netflix-Gpt
 
 - create react app
-- install tailwindcss
- 
+- Configured tailwindcss
+- Header 
+- Login Form
+- Sign up From
 
 # Features
 - Login/Sign Up
