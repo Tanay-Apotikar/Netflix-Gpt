@@ -3,8 +3,20 @@
 - create react app
 - Configured tailwindcss
 - Header 
+- ROuting of app
 - Login Form
 - Sign up From
+- Form Validation
+- useRef Hook
+- Firebase setup
+- Deploying App to Production
+- create SignUp User Account 
+- Implement Sign In User Api
+- Created Redux Store with userSlice
+- Implement Sign Out
+- Update Profile
+- Fetch From TMDB Movies
+
 
 # Features
 - Login/Sign Up
