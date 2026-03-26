@@ -7,7 +7,7 @@ import {
   updateProfile,
 } from "firebase/auth";
 import { auth } from "../utils/firebase";
-import { useNavigate } from "react-router-dom";
+import { USER_AVTAR } from "../utils/constants";
 import { addUser } from "../utils/userSlice";
 import { useDispatch } from "react-redux";
 
@@ -16,7 +16,7 @@ const Login = () => {
   const [errorMessage, setErrorMessage] = useState(null);
 
   const dispatch = useDispatch();
-  const navigate = useNavigate();
+ 
 
   const name = useRef(null);
   const email = useRef(null);
@@ -51,22 +51,20 @@ const Login = () => {
           const user = userCredential.user;
           updateProfile(user, {
             displayName: name.current.value,
-            photoURL:
-              "https://avatars.githubusercontent.com/u/144333096?s=400&v=4",
+            photoURL:USER_AVTAR,
           })
             .then(() => {
               // Profile updated!
-              const updatedUser = auth.currentUser;
+              const {uid,email,displayName,photoURL} = auth.currentUser;
 
               dispatch(
                 addUser({
-                  uid: updatedUser.uid,
-                  email: updatedUser.email,
-                  displayName: updatedUser.displayName,
-                  photoURL: updatedUser.photoURL,
+                  uid: uid,
+                  email: email,
+                  displayName: displayName,
+                  photoURL: photoURL,
                 }),
               );
-              navigate("/browse");
             })
             .catch((error) => {
               // An error occurred
@@ -74,7 +72,7 @@ const Login = () => {
             });
           // ...
 
-          console.log(user);
+        
         })
         .catch((error) => {
           const errorCode = error.code;
@@ -95,8 +93,6 @@ const Login = () => {
           const user = userCredential.user;
           // ...
 
-          console.log(user);
-          navigate("/browse");
         })
         .catch((error) => {
           const errorCode = error.code;
