@@ -3,7 +3,7 @@ import useMovietrailer from "../hooks/useMovieTrailer";
 
 const VideoBcakground = ({ movieId }) => {
   const trailerVideo = useSelector((store) => store.movies?.trailerVideo);
-  console.log(trailerVideo?.key);
+  
   useMovietrailer(movieId)
   return (
     <div className="">

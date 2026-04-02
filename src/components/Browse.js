@@ -1,23 +1,34 @@
 import Header from "./Header";
-import useNowPlayingMovies from '../hooks/useNowPlayingMovies'
+import useNowPlayingMovies from "../hooks/useNowPlayingMovies";
 import { MainContainer } from "./MainContainer";
-import SecondaryContainer  from "./SecondaryContainer";
+import SecondaryContainer from "./SecondaryContainer";
 import usePopularMovies from "../hooks/usePopularMovies";
 import useTopRatedMovies from "../hooks/useTopRatedMovies";
 import useUpcommingMovies from "../hooks/useUpcommingMovies";
 import useTrandingMovies from "../hooks/useTrendingMovies";
+import GptSearch from "./GptSearch";
+import { useSelector } from "react-redux";
 
 const Browse = () => {
-usePopularMovies();
-useNowPlayingMovies();
-useTopRatedMovies();
-useUpcommingMovies();
-useTrandingMovies();
+  const showGptSearch = useSelector((store) => store.gpt.showGptSearch);
+  usePopularMovies();
+  useNowPlayingMovies();
+  useTopRatedMovies();
+  useUpcommingMovies();
+  useTrandingMovies();
   return (
     <div>
       <Header />
-      <MainContainer />
-      <SecondaryContainer />
+
+      {showGptSearch ? (
+        <GptSearch />
+      ) : (
+        <>
+          <MainContainer />
+          <SecondaryContainer />
+        </>
+      )}
+ 
     </div>
   );
 };

@@ -35,7 +35,10 @@
 - TMDB Image CDN URL
 - Maid THe Browse Page Better With Tailwind Css
 - usePopularMovies with custom hooks
-- GPT Search Feature
+- GPT Search Page
+- GPT Search Bar
+- (FEATURE) Multi - Language Feature in Our App
+
 
 # Features
 - Login/Sign Up
