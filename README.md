@@ -35,6 +35,7 @@
 - TMDB Image CDN URL
 - Maid THe Browse Page Better With Tailwind Css
 - usePopularMovies with custom hooks
+- GPT Search Feature
 
 # Features
 - Login/Sign Up

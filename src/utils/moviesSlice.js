@@ -4,21 +4,41 @@ const moviesSlice = createSlice({
   name: "movies",
   initialState: {
     nowPlayingMovies: null,
+    popularMovies: null,
+    topRatedMovies: null,
+    upcommingMovies: null,
+    trendingMovies:null,
     trailerVideo: null,
   },
   reducers: {
     addNowPlayingMovies: (state, action) => {
       state.nowPlayingMovies = action.payload;
     },
-     addPopularMovies: (state, action) => {
-      state.addPopularMovies = action.payload;
+    addPopularMovies: (state, action) => {
+      state.popularMovies = action.payload;
     },
-    addTrailerVideo: (state, action)=>{
+    addTopRatedMovies: (state, action) => {
+      state.topRatedMovies = action.payload;
+    },
+    addUpcommingMovies: (state, action) => {
+      state.upcommingMovies = action.payload;
+    },
+    addTrendingMovies: (state, action) => {
+      state.trendingMovies = action.payload;
+    },
+    addTrailerVideo: (state, action) => {
       state.trailerVideo = action.payload;
-    }
+    },
   },
 });
 
-export const { addNowPlayingMovies, addTrailerVideo, addPopularMovies  } = moviesSlice.actions;
+export const {
+  addNowPlayingMovies,
+  addTrailerVideo,
+  addPopularMovies,
+  addTopRatedMovies,
+  addUpcommingMovies,
+  addTrendingMovies,
+} = moviesSlice.actions;
 
 export default moviesSlice.reducer;
