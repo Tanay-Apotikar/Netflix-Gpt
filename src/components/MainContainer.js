@@ -9,7 +9,7 @@ export const MainContainer = () => {
 
   if (!movies) return;
 
-  const mainMovies = movies[2];
+  const mainMovies = movies[3]
 
 
   const { original_title, overview, id } = mainMovies;

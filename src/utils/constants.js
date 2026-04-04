@@ -10,7 +10,7 @@ export const API_OPTIONS = {
   headers: {
     accept: "application/json",
     Authorization:
-      "Bearer eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiI3NTQ1Yjk4MDdlODAzNjYyNjM4OTg3NmI5MGVjMWVmNiIsIm5iZiI6MTc3NDM1NzA4NS40MzYsInN1YiI6IjY5YzI4YTVkNjQxNTgyZDY2ZmQyNGZmZSIsInNjb3BlcyI6WyJhcGlfcmVhZCJdLCJ2ZXJzaW9uIjoxfQ.JJbqHZpRv1uMJ4zxrstJZlXXTFeEGUh_Wn8LRSbAZHI",
+      "Bearer " + process.env.REACT_APP_TMDB_KEY,
   },
 };
 
@@ -24,3 +24,5 @@ export const SUPPORTED_LANGUAGES = [
   { identifire: "hindi", name: "Hindi" },
   { identifire: "spanish", name: "Spanish" },
 ];
+
+export const OPENAI_KEY = process.env.REACT_APP_OPENAI_KEY;
