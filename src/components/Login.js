@@ -22,6 +22,7 @@ const Login = () => {
   const email = useRef(null);
   const password = useRef(null);
 
+  // Switches Ui when User Click "Sign Up Now and Sign In Now"
   const toggleSignInForm = () => {
     setIsSignInForm(!isSignInForm);
   };
@@ -34,6 +35,7 @@ const Login = () => {
       password.current?.value,
       name.current?.value,
     );
+  
     setErrorMessage(message);
     if (message) return;
 
@@ -59,10 +61,10 @@ const Login = () => {
 
               dispatch(
                 addUser({
-                  uid: uid,
-                  email: email,
-                  displayName: displayName,
-                  photoURL: photoURL,
+                  uid: user.uid,
+                  email: user.email,
+                  displayName: user.displayName,
+                  photoURL: user.photoURL,
                 }),
               );
             })
@@ -108,14 +110,15 @@ const Login = () => {
       <Header />
       <div className="absolute">
         <img
-          className=""
+          className="h-screen object-cover md:w-screen"
           src={BG_URL}
           alt="Bg_image"
         />
       </div>
       <form
+      //Prevent Page Reload
         onSubmit={(e) => e.preventDefault()}
-        className="w-3/12 p-12 absolute bg-black my-36 mx-auto left-0 right-0   text-white bg-opacity-80"
+        className="w-full md:w-3/12 p-12 absolute bg-black my-36 mx-auto left-0 right-0   text-white bg-opacity-80"
       >
         <h1 className="font-bold text-3xl py-4">
           {isSignInForm ? "Sign In" : "Sign Up"}

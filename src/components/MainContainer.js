@@ -9,13 +9,13 @@ export const MainContainer = () => {
 
   if (!movies) return;
 
-  const mainMovies = movies[3]
+  const mainMovies = movies[4]
 
 
   const { original_title, overview, id } = mainMovies;
 
   return (
-    <div>
+    <div className="pt-[30%] bg-black md:bg-transparent md:pt-0">
       <VideoTitle title={original_title} overview={overview} />
       <VideoBcakground movieId={id} />
     </div>

@@ -38,6 +38,15 @@
 - GPT Search Page
 - GPT Search Bar
 - (FEATURE) Multi - Language Feature in Our App
+- Get Open AI Api Key 
+- Gpt Search API Call
+- Fetch GPT MOvie Suggestions From Tmdb
+- gpt slice addded data 
+- Reused Movie List Component to make movie suggestion container
+- Memoization 
+- added .env file 
+- made our site Responsive
+- Add diff Validation
 
 
 # Features

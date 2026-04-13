@@ -5,17 +5,15 @@ import { BG_URL } from "../utils/constants";
 
 const GptSearch = () => {
   return (
-    <div>
+    <>
       <div className="fixed -z-10">
-        <img
-          className=""
-          src={BG_URL}
-          alt="Bg_image"
-        />
+        <img className="h-screen object-cover md:h-auto md:w-screen" src={BG_URL} alt="Bg_image" />
       </div>
-      <GptSearchBar />
-      <GptMovieSuggestion />
-    </div>
+      <div className="">
+        <GptSearchBar />
+        <GptMovieSuggestion />
+      </div>
+    </>
   );
 };
 
